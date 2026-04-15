@@ -1,0 +1,14 @@
+.DS_Store
+*.local
+*.log*
+
+node_modules
+dist/
+
+.rspack-profile-*/
+
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+.env
